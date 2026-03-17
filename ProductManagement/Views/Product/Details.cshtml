@@ -1,0 +1,12 @@
+﻿@model ProductManagement.Models.ProductViewModel
+
+<h2>Product Details</h2>
+
+<div>
+    <p><b>ID:</b> @Model.ProductId</p>
+    <p><b>Name:</b> @Model.ProductName</p>
+    <p><b>Price:</b> @Model.Price</p>
+    <p><b>Category:</b> @Model.CategoryName</p>
+</div>
+
+<a asp-action="Index">Back to List</a>

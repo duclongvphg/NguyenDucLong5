@@ -1,0 +1,34 @@
+﻿@model ProductManagement.Models.ProductViewModel
+
+<h2>Edit Product</h2>
+
+<form asp-action="Edit">
+
+    <input type="hidden" asp-for="ProductId" />
+
+    <div>
+        <label>Product Name</label>
+        <input asp-for="ProductName" class="form-control" />
+    </div>
+
+    <div>
+        <label>Price</label>
+        <input asp-for="Price" class="form-control" />
+    </div>
+
+    <div>
+        <label>Category</label>
+        <select asp-for="CategoryId" asp-items="Model.Categories" class="form-control"></select>
+    </div>
+
+    <br>
+
+    <button type="submit" class="btn btn-primary">
+        Save
+    </button>
+
+</form>
+
+<br>
+
+<a asp-action="Index">Back to List</a>
